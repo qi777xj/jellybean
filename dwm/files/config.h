@@ -102,8 +102,8 @@ static Key keys[] = {
 	{ MODKEY,			            XK_minus,  setgaps,        {.i = -1 } },
 	{ MODKEY,			            XK_equal,  setgaps,	       {.i = 0  } },
 	{ MODKEY|ShiftMask,		        XK_equal,  setgaps,	       {.i = -1 } },
-	{ 0,                            XK_Print,  spawn,          SHCMD("maim /home/jellybean/Pictures/ScreenShots/screenshot-$(date +%Y%m%d%H%M%S).png") },
-	{ MODKEY,                       XK_Print,  spawn,          SHCMD("maim -s -u /home/jellybean/Pictures/ScreenShots/screenshot-$(date +%Y%m%d%H%M%S).png") },
+	{ 0,                            XK_Print,  spawn,          SHCMD("maim | tee $HOME/Pictures/ScreenShots/screenshot-$(date +%Y%m%d%H%M%S).png | xclip -selection clipboard -t image/png") },
+	{ MODKEY,                       XK_Print,  spawn,          SHCMD("maim -s -u | tee $HOME/Pictures/ScreenShots/screenshot-$(date +%Y%m%d%H%M%S).png | xclip -selection clipboard -t image/png") },
 	{ MODKEY|ShiftMask,             XK_s,      spawn,          SHCMD("sleep 0.5; xset dpms force off; slock") },
 	TAGKEYS(                        XK_1,                      0)
 	TAGKEYS(                        XK_2,                      1)
