@@ -1,0 +1,27 @@
+#!/bin/sh -e
+
+cargo build --manifest-path src_rust/rust_audio_core/Cargo.toml --release
+cargo build --manifest-path src_rust/rust_viz_core/Cargo.toml --release
+cargo build --manifest-path src_rust/rust_launcher/Cargo.toml --release
+
+mkdir -p "$1/usr/share/hiresti"
+mkdir -p "$1/usr/share/icons/hicolor"
+
+cp -r src/. "$1/usr/share/hiresti"
+cp -r icons "$1/usr/share/hiresti"
+
+install -Dm644 version.txt "$1/usr/share/hiresti/version.txt"
+install -Dm644 LICENSE "$1/usr/share/licenses/hiresti/LICENSE"
+
+install -Dm755 src_rust/rust_audio_core/target/release/librust_audio_core.so \
+    "$1/usr/share/hiresti/src_rust/rust_audio_core/target/release/librust_audio_core.so"
+install -Dm755 src_rust/rust_viz_core/target/release/libviz_core.so \
+    "$1/usr/share/hiresti/src_rust/rust_viz_core/target/release/libviz_core.so"
+install -Dm755 src_rust/rust_launcher/target/release/hiresti \
+    "$1/usr/bin/hiresti"
+
+cp -r icons/hicolor/. "$1/usr/share/icons/hicolor"
+install -Dm644 icons/hicolor/128x128/apps/hiresti.png \
+    "$1/usr/share/icons/hicolor/128x128/apps/com.hiresti.player.png"
+install -Dm644 icons/hicolor/scalable/apps/hiresti.svg \
+    "$1/usr/share/icons/hicolor/scalable/apps/com.hiresti.player.svg"

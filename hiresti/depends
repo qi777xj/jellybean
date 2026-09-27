@@ -1,0 +1,17 @@
+alsa-lib
+clang                       make
+gsettings-desktop-schemas
+gst-plugins-bad
+gst-plugins-good
+gst-plugins-ugly
+gstreamer
+gtk+4
+libadwaita
+pipewire
+pygobject
+python
+libusb
+mesa
+libglvnd
+rust                        make
+webkit2gtk
