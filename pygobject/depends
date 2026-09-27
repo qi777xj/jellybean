@@ -1,0 +1,5 @@
+gobject-introspection
+meson                   make
+pycairo
+python
+python-setuptools       make
