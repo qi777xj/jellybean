@@ -71,7 +71,7 @@ if ld --version | grep mold; then
     export PATH="$PWD:$PATH"
 fi
 
-cmake -B build \
+cmake -B build -G Ninja \
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DCMAKE_INSTALL_LIBEXECDIR=/usr/lib \
@@ -98,8 +98,6 @@ cmake -B build \
     -DENABLE_WEB_CRYPTO="${tasn:-OFF}" \
     -DENABLE_SPEECH_SYNTHESIS=OFF \
     -DUSE_AVIF=OFF \
-    -DUSE_GSTREAMER_GL=OFF \
-    -DUSE_GSTREAMER_TRANSCODER=OFF \
     -DUSE_GTK4=OFF \
     -DUSE_JPEGXL=OFF \
     -DUSE_LCMS=OFF \
