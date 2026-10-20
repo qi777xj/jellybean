@@ -6,7 +6,7 @@ pkg-config --exists gobject-introspection-1.0 && gi=en
 
 meson setup \
     -Dprefix=/usr \
-    -Dgl=disabled \
+    -Dgl=enabled \
     -Dtests=disabled \
     -Dtremor=disabled \
     -Dexamples=disabled \

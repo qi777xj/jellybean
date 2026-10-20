@@ -1,6 +1,7 @@
 alsa-lib
 glib
 gstreamer
+libdrm
 libjpeg-turbo
 libpng
 libvorbis
