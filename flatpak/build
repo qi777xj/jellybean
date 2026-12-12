@@ -17,7 +17,7 @@ meson setup \
     -Dsystem_helper=disabled \
     -Dxauth=enabled \
     -Ddocbook_docs=disabled \
-    -Dgtkdoc=disabled \
+    -Dapi_docs=disabled \
     -Dtests=false \
     output
 
