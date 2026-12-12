@@ -1,2 +1,2 @@
-https://dl.winehq.org/wine/source/11.x/wine-11.20.tar.xz
-https://github.com/mstorsjo/llvm-mingw/releases/download/20261006/llvm-mingw-20261006-ucrt-ubuntu-22.04-x86_64.tar.xz llvm-mingw
+https://dl.winehq.org/wine/source/11.x/wine-11.23.tar.xz
+https://github.com/mstorsjo/llvm-mingw/releases/download/20261202/llvm-mingw-20261202-ucrt-ubuntu-22.04-x86_64.tar.xz llvm-mingw
